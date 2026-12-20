@@ -58,8 +58,8 @@ I build and deploy machine learning systems for **retail demand forecasting**, *
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](./profile-assets/linkedin.svg)](https://www.linkedin.com/in/udaykirans425/) [![Gmail](./profile-assets/gmail.svg)](mailto:udaykiran.s425@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF752F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://udaykirans425.github.io/)
+[![LinkedIn](./profile-assets/linkedin.svg)](https://www.linkedin.com/in/udaykirans425/)
+[![Gmail](./profile-assets/gmail.svg)](mailto:udaykiran.s425@gmail.com)
 
-*Open to AI Engineer and Machine Learning Engineer roles.*
-
-<!-- Brand marks from Simple Icons v13.21.0 (https://simpleicons.org). Custom symbols for SQL, XGBoost, Pinecone and Delta Lake. Stats from github-readme-stats-fast. -->
+*I’m open to AI, machine learning engineering, and MLOps roles.*
